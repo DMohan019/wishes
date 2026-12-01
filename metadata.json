@@ -1,0 +1,6 @@
+{
+  "name": "Midnight Vault — Birthday Countdown & Surprise",
+  "description": "An interactive Midnight Velvet & Warm Gold birthday countdown, 4-digit PIN vault, runaway prompt, 5-candle cake, scratch-off gift card, and sealed stationery letter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
